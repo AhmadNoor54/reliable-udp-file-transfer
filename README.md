@@ -2,8 +2,6 @@
 
 A Python-based file transfer application that provides reliable file transfer over UDP using a custom reliability mechanism based on acknowledgements, sequence numbers, sliding windows, and Go-Back-N ARQ.
 
-The project provides a Streamlit web interface for sending and receiving files.
-
 ## Technologies Used
 
 - Python
