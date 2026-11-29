@@ -1,19 +1,10 @@
 # Reliable UDP File Transfer
 
-A Python-based file transfer application that provides reliable file transfer over UDP using a custom reliability mechanism based on acknowledgements, sequence numbers, sliding windows, and Go-Back-N ARQ.
+A Python-based file transfer application that provides reliable file transmission over UDP using a custom Go-Back-N ARQ protocol.
 
-## Technologies Used
-
-- Python
-- UDP
-- Python Socket Programming
-- Streamlit
-- Go-Back-N ARQ
-- Sliding Window
-- Computer Networking Concepts
-
+The application uses sequence numbers, acknowledgements, a sliding window, and retransmissions to improve reliability over UDP, with a simple Streamlit web interface.
   
-# Working Procedure
+## Working Procedure
 ---------------------
 1. Run the main file "app.py" using "streamlit run app.py" from the command prompt.
 2. On web page, select Sender mode on one system and Receiver mode on the other.
